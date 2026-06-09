@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://dxcssu4sus6lg"]
+
+[ext_resource type="Script" uid="uid://copjkc0t66gf6" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="Texture2D" uid="uid://dm6cf1yi12wta" path="res://assets/ESTOMAGO.png" id="2_stomach"]
+[ext_resource type="Texture2D" uid="uid://d21d6h7dvehqg" path="res://assets/CAZA.png" id="3_menu"]
+[ext_resource type="Texture2D" uid="uid://bpu1g3lj64xdj" path="res://assets/antibiotic-man.png" id="4_player"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(112, 152)
+
+[node name="Main" type="Node2D" unique_id=1109755532]
+script = ExtResource("1_main")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1845218061]
+z_index = -10
+position = Vector2(540, 960)
+texture = ExtResource("2_stomach")
+
+[node name="Antibiotico" type="Area2D" parent="." unique_id=1943912154]
+position = Vector2(540, 1600)
+
+[node name="Sprite2D" type="Sprite2D" parent="Antibiotico" unique_id=2091381450]
+scale = Vector2(2.1, 2.1)
+texture = ExtResource("4_player")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Antibiotico" unique_id=492766312]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=389009337]
+visible = false
+
+[node name="ScoreLabel" type="Label" parent="HudLayer" unique_id=88919571]
+offset_left = 34.0
+offset_top = 28.0
+offset_right = 334.0
+offset_bottom = 108.0
+
+[node name="HealthLabel" type="Label" parent="HudLayer" unique_id=26606590]
+offset_left = 760.0
+offset_top = 28.0
+offset_right = 1060.0
+offset_bottom = 108.0
+
+[node name="CenterLabel" type="Label" parent="HudLayer" unique_id=1563210710]
+visible = false
+offset_top = 810.0
+offset_right = 1080.0
+offset_bottom = 930.0
+horizontal_alignment = 1
+
+[node name="MenuLayer" type="CanvasLayer" parent="." unique_id=1861706737]
+
+[node name="MenuBackground" type="Sprite2D" parent="MenuLayer" unique_id=1060695314]
+position = Vector2(540, 960)
+texture = ExtResource("3_menu")
+
+[node name="PlayButton" type="Button" parent="MenuLayer" unique_id=2049846279]
+offset_left = 339.0
+offset_top = 1261.0
+offset_right = 739.0
+offset_bottom = 1379.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 1
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 0)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0)
+text = ""
+flat = true

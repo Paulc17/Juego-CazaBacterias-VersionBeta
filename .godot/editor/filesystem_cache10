@@ -1,0 +1,13 @@
+72322a848ab928aa5c89f0cb78209805
+::res://::1780963808
+export_presets.cfg::TextFile::-1::1780448257::0::1::::<><><>0<>0<><>::
+README.md::TextFile::-1::1780425292::0::1::::<><><>0<>0<><>::
+::res://assets/::1780444510
+antibiotic-man.png::CompressedTexture2D::3482131738018304131::1778993774::1780425528::1::::<><><>0<>0<>57370262868794a77dd4574603c75e46<>res://.godot/imported/antibiotic-man.png-b5e2d158f6bba6790eb768b227aa983e.ctex::
+Bacteria1.png::CompressedTexture2D::8707004356934871073::1779766816::1780425528::1::::<><><>0<>0<>3381da9b6eab020832d73589a2979a20<>res://.godot/imported/Bacteria1.png-6867fcb1dcfef66e038e77b8fe258e06.ctex::
+CAZA.png::CompressedTexture2D::9108272578762810386::1779842586::1780425528::1::::<><><>0<>0<>1611a3aaa08baa0f6a1fd4e77c7f87f1<>res://.godot/imported/CAZA.png-c2e85783da093be52315f83fdad6c232.ctex::
+ESTOMAGO.png::CompressedTexture2D::8065655651148327382::1779850126::1780426198::1::::<><><>0<>0<>0ab026000fce3784ebf311964b4ec812<>res://.godot/imported/ESTOMAGO.png-6d7882a650dfd8b421386b928f32215d.ctex::
+::res://scenes/::1780444510
+Main.tscn::PackedScene::8778860356533891016::1780426160::0::1::::<><><>0<>0<><>::uid://copjkc0t66gf6::::res://scripts/Main.gd<>uid://dm6cf1yi12wta::::res://assets/ESTOMAGO.png<>uid://d21d6h7dvehqg::::res://assets/CAZA.png<>uid://bpu1g3lj64xdj::::res://assets/antibiotic-man.png
+::res://scripts/::1780963153
+Main.gd::GDScript::5787015300076234985::1780963153::0::1::::<>Node2D<><>0<>0<><>::

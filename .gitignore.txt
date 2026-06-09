@@ -1,0 +1,12 @@
+.godot/
+.import/
+export_presets.cfg
+export.cfg
+
+*.tmp
+*.translation
+*.apk
+*.apk.idsig
+
+.DS_Store
+Thumbs.db
